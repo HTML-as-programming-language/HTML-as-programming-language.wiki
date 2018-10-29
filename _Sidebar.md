@@ -1,7 +1,7 @@
 # Wiki
 * **[[Getting started]]**
 * **HTML Tags & Elements**
-  * [[variables & constants]]
+  * [[variables and constants]]
   * [[assignments]]
   * [[booleans]]
   * [[piles/arrays]]
