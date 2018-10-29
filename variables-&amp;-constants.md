@@ -48,6 +48,8 @@ To create a constant you use a `<const>` tag, which works exactly the same as th
 ```html
 <const myConstant=10/>
 ```
+
+C-code
 ```c
 static const myConstant = 10;
 ```
