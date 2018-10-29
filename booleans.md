@@ -29,4 +29,29 @@ myBoolean = false;
 
 
 # Initiating a boolean
-You could initate a boolean like you would 
+You could initate a boolean like you would initate any other variable:
+```html
+<var myBoolean=cake type="boolean"/>
+```
+
+But why not use a custom tag:
+
+HTML:
+```html
+<cake>myBoolean</cake>
+```
+C-code:
+```c
+boolean myBoolean = true;
+```
+
+HTML:
+```html
+<lie>myBoolean</lie>
+```
+C-code:
+```c
+boolean myBoolean = false;
+```
+
+Remember that these tags (`<cake>` and `<lie>`) are only for initating booleans!
