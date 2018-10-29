@@ -4,7 +4,7 @@
   * [[variables and constants]]
   * [[assignments]]
   * [[booleans]]
-  * [[piles/arrays]]
+  * [[piles (arrays)]]
   * [[loops]]
   * [[expressions, if/else]]
   * [[functions]]
